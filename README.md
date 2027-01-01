@@ -2,7 +2,7 @@
 
 **Computer Science graduate (Lancaster University)** · backend and full-stack engineering
 
-EU citizen based in the UK · always up for a challenge
+EU citizen based in the UK
 
 ### Projects
 
